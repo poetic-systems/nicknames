@@ -19,6 +19,14 @@ func TestGetNicknames(t *testing.T) {
 			expected: []string{"abbe", "abbey", "abbi", "abbie", "abby", "gail", "nabby"},
 		},
 		{
+			name:     "Aaron",
+			expected: []string{"erin", "ron", "ronnie"},
+		},
+		{
+			name:     "  ABBIGAIL ",
+			expected: []string{"abbe", "abbey", "abbi", "abbie", "abby", "gail", "nabby"},
+		},
+		{
 			name:     "nonexistent",
 			expected: nil,
 		},
