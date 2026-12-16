@@ -1,6 +1,6 @@
 module github.com/poetic-systems/nicknames
 
-go 1.26.11
+go 1.26.0
 
 require github.com/go-git/go-git/v5 v5.19.4
 
