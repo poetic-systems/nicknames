@@ -20,6 +20,7 @@ import "github.com/poetic-systems/nicknames"
 func main() {
     nicks := nicknames.GetNicknames("aaron")
     // returns []string{"erin", "ron", "ronnie"}
+    // lookup ignores case and surrounding whitespace: "Aaron" gives the same result
 }
 ```
 
